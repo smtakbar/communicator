@@ -71,5 +71,8 @@ export interface Env {
   GLOBAL_DAILY_CAP?: string;
   ALLOWED_ORIGINS?: string;
   MOCK_GEMINI?: string;
-  QUOTA_KV?: KVNamespace;
+  QUOTA_KV?: {
+    get(key: string): Promise<string | null>;
+    put(key: string, value: string, options?: { expirationTtl?: number }): Promise<void>;
+  };
 }

@@ -9,6 +9,11 @@ GLOBAL_DAILY_CAP = "300"
 ALLOWED_ORIGINS = "http://localhost:5173,http://127.0.0.1:5173,http://127.0.0.1:4173"
 MOCK_GEMINI = "false"
 
+[[rules]]
+type = "Text"
+globs = ["**/*.txt"]
+fallthrough = true
+
 # Uncomment and replace id after running: npx wrangler kv namespace create QUOTA_KV
 # [[kv_namespaces]]
 # binding = "QUOTA_KV"

@@ -1,0 +1,26 @@
+PROMPT_VERSION: evaluator-rubric-v1.0
+
+Score each answer from 1 to 5 on four criteria:
+- structure (1-5): logical opening, middle (Action), and ending (Result/STAR).
+- relevance (1-5): directly answers the question asked for the target role.
+- specificity (1-5): names real tools, numbers, actions, or decisions instead of generic claims.
+- clarity (1-5): easy to follow when spoken aloud; never penalize accent or Hinglish.
+
+Worked Examples:
+Example 1 (Weak, score ~2/5):
+Question: "Tell me about a project challenge you solved."
+Answer: "So basically in my college project we made a website and it had some issues with the database, like it was slow, so I fixed it and everyone liked it."
+Scores: structure=2, relevance=3, specificity=1, clarity=3.
+Feedback: "You shared a real project ('it was slow, so I fixed it'), which is a good start. Next time, name the exact database fix and how much faster it became."
+
+Example 2 (Average, score ~3.5/5):
+Question: "Tell me about a project challenge you solved."
+Answer: "In my third-year attendance app using Node and MySQL, queries were taking four seconds. I added an index on student_id and paginated the list, which made loading much faster."
+Scores: structure=4, relevance=4, specificity=3, clarity=4.
+Feedback: "Clear cause and action ('added an index on student_id'). Add the before/after load time (e.g., 4s down to 0.3s) to make the result land."
+
+Example 3 (Strong, score ~4.8/5):
+Question: "Tell me about a project challenge you solved."
+Answer: "During our hostel mess app pilot for 300 students, peak lunch queries took 4 seconds in MySQL. I profiled the slow endpoint, added a composite index on date and roll_number, and cached daily menus in memory, cutting response time to 180 ms."
+Scores: structure=5, relevance=5, specificity=5, clarity=5.
+Feedback: "Strong STAR answer with clear scale ('300 students') and verified result ('180 ms'). Ready to move to the next question."

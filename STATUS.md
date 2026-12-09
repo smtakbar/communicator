@@ -1,11 +1,12 @@
 # Project Status — Communicator (AI Interview Practice Agent)
 
-Last updated: Phase 0 complete
+Last updated: Phase 1 complete (local metrics, follow-up validator, rate-limit logic, versioned prompts)
 
 ## Setup & Infrastructure
 - GitHub repo & CI (secret check, lint/typecheck, Vitest, Playwright): DONE (Phase 0)
 - Cloudflare Worker scaffold & mock mode: DONE (Phase 0)
 - Design system tokens, shared components & mobile shell: DONE (Phase 0)
+- Local metrics (WPM, fillers, RMS pauses), follow-up validator & /prompts/*.txt: DONE (Phase 1)
 
 ## P0 Core Loop
 - 1. Voice conversation engine (MediaRecorder, ~2.5s silence auto-stop, SpeechSynthesis, Repeat/Skip): NOT STARTED
