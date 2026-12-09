@@ -1,0 +1,32 @@
+{
+  "name": "communicator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:worker": "wrangler dev --config worker/wrangler.toml",
+    "build": "tsc --noEmit && vite build",
+    "build:worker": "tsc -p tsconfig.worker.json --noEmit",
+    "lint": "tsc --noEmit && tsc -p tsconfig.worker.json --noEmit && node scripts/check-secrets.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "check:secrets": "node scripts/check-secrets.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38",
+    "preact": "^10.25.4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250214.0",
+    "@playwright/test": "^1.50.1",
+    "@preact/preset-vite": "^2.9.3",
+    "@types/node": "^22.13.4",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5",
+    "wrangler": "^3.109.2"
+  }
+}

@@ -1,0 +1,98 @@
+:root {
+  /* Palette — Confident Coaching Light Mode */
+  --bg-app: #f7f8fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eef2f6;
+  --bg-elevated: #ffffff;
+
+  --ink-primary: #111827;
+  --ink-secondary: #4b5563;
+  --ink-muted: #6b7280;
+
+  --border-subtle: #e5e7eb;
+  --border-strong: #cbd5e1;
+
+  /* Single Brand Accent — Deep Coaching Teal (WCAG AA >= 4.5:1 with #FFFFFF) */
+  --accent: #0f766e;
+  --accent-hover: #0d625c;
+  --accent-ink: #ffffff;
+  --accent-soft: #ccfbf1;
+  --accent-soft-ink: #115e59;
+
+  /* Semantic Status */
+  --status-good: #15803d;
+  --status-good-soft: #dcfce7;
+  --status-warn: #b45309;
+  --status-warn-soft: #fef3c7;
+  --status-bad: #b91c1c;
+  --status-bad-soft: #fee2e2;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+
+  /* Spacing (4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Touch & Layout */
+  --tap-min: 48px;
+  --nav-height: 64px;
+  --container-max: 560px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+  --focus-ring: 0 0 0 3px rgba(15, 118, 110, 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-app: #0b1117;
+    --bg-surface: #131b24;
+    --bg-subtle: #1b2531;
+    --bg-elevated: #18222e;
+
+    --ink-primary: #f3f4f6;
+    --ink-secondary: #cbd5e1;
+    --ink-muted: #94a3b8;
+
+    --border-subtle: #24303e;
+    --border-strong: #374759;
+
+    --accent: #14b8a6;
+    --accent-hover: #2dd4bf;
+    --accent-ink: #042f2e;
+    --accent-soft: #134e4a;
+    --accent-soft-ink: #99f6e4;
+
+    --status-good: #4ade80;
+    --status-good-soft: #14532d;
+    --status-warn: #fbbf24;
+    --status-warn-soft: #451a03;
+    --status-bad: #f87171;
+    --status-bad-soft: #450a0a;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+    --focus-ring: 0 0 0 3px rgba(45, 212, 191, 0.4);
+  }
+}
